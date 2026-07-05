@@ -42,6 +42,16 @@ input {
   align-items: start;
 }
 
+.form-page {
+  width: min(520px, calc(100% - 32px));
+  grid-template-columns: 1fr;
+  align-items: center;
+}
+
+.dashboard-page {
+  grid-template-columns: 1fr;
+}
+
 .form-panel,
 .dashboard-panel {
   background: rgba(255, 255, 255, 0.92);
@@ -52,8 +62,6 @@ input {
 
 .form-panel {
   padding: 28px;
-  position: sticky;
-  top: 24px;
 }
 
 .dashboard-panel {
@@ -188,6 +196,26 @@ button:disabled {
   cursor: not-allowed;
   opacity: 0.7;
   transform: none;
+}
+
+.text-link,
+.secondary-link {
+  color: var(--accent);
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.text-link:hover,
+.secondary-link:hover {
+  color: var(--accent-dark);
+  text-decoration: underline;
+}
+
+.actions-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
 }
 
 .secondary-button {

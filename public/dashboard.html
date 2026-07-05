@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>XAVIER CARD Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="app-shell dashboard-page">
+      <section class="dashboard-panel" aria-labelledby="dashboard-title">
+        <div class="dashboard-header">
+          <div>
+            <p class="eyebrow">Dashboard</p>
+            <h1 id="dashboard-title">Submitted Details</h1>
+          </div>
+          <div class="actions-row">
+            <a class="secondary-link" href="/form">Open form</a>
+            <button id="refreshButton" class="secondary-button" type="button">Refresh</button>
+          </div>
+        </div>
+
+        <div id="cardsGrid" class="cards-grid"></div>
+        <p id="emptyState" class="empty-state">No card details submitted yet.</p>
+      </section>
+    </main>
+
+    <script src="dashboard.js"></script>
+  </body>
+</html>

@@ -6,8 +6,12 @@ services:
     buildCommand: npm install
     startCommand: npm start
     envVars:
+      - key: NODE_VERSION
+        value: 24.16.0
       - key: NODE_ENV
         value: production
+      - key: CORS_ORIGINS
+        value: https://xavier-c.onrender.com
       - key: DB_FILE
         value: /var/data/xavier-card.sqlite
       - key: UPLOAD_DIR
