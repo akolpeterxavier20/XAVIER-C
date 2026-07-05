@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>XAVIER CARD</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="form-panel" aria-labelledby="form-title">
+        <div class="brand-row">
+          <div class="brand-mark">XC</div>
+          <div>
+            <p class="eyebrow">Registration</p>
+            <h1 id="form-title">XAVIER CARD</h1>
+          </div>
+        </div>
+
+        <form id="cardForm" class="card-form">
+          <label>
+            <span>Name</span>
+            <input id="name" name="name" type="text" autocomplete="name" placeholder="Enter full name" required>
+          </label>
+
+          <label>
+            <span>Phone number</span>
+            <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="+254 700 000 000" required>
+          </label>
+
+          <label class="photo-field">
+            <span>Photo</span>
+            <input id="photo" name="photo" type="file" accept="image/*" required>
+            <strong>Choose a passport photo</strong>
+            <small>JPG, PNG, or WEBP up to 5MB</small>
+          </label>
+
+          <button type="submit">Submit card</button>
+          <p id="formMessage" class="message" role="status"></p>
+        </form>
+      </section>
+
+      <section class="dashboard-panel" aria-labelledby="dashboard-title">
+        <div class="dashboard-header">
+          <div>
+            <p class="eyebrow">Dashboard</p>
+            <h2 id="dashboard-title">Submitted Details</h2>
+          </div>
+          <button id="refreshButton" class="secondary-button" type="button">Refresh</button>
+        </div>
+
+        <div id="cardsGrid" class="cards-grid"></div>
+        <p id="emptyState" class="empty-state">No card details submitted yet.</p>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>

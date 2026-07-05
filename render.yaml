@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: xavier-card
+    env: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: DB_FILE
+        value: /var/data/xavier-card.sqlite
+      - key: UPLOAD_DIR
+        value: /var/data/uploads
+    disk:
+      name: xavier-card-data
+      mountPath: /var/data
+      sizeGB: 1

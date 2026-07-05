@@ -1,0 +1,21 @@
+{
+  "name": "xavier-card",
+  "version": "1.0.0",
+  "description": "XAVIER CARD form, SQLite storage, and dashboard.",
+  "main": "server/index.js",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node server/index.js"
+  },
+  "keywords": [
+    "xavier",
+    "card",
+    "sqlite",
+    "node"
+  ],
+  "author": "",
+  "license": "ISC"
+}
